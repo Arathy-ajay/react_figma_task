@@ -1,0 +1,37 @@
+{
+  "colors": {
+    "primary": "#B9FF66",
+    "dark": "#191A23",
+    "light": "#F3F3F3",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "fontFamily": "Inter",
+    "desktop": {
+      "h1": { "fontSize": "60px", "fontWeight": 800, "lineHeight": 1.2 },
+      "h2": { "fontSize": "40px", "fontWeight": 700, "lineHeight": 1.3 },
+      "h3": { "fontSize": "32px", "fontWeight": 700, "lineHeight": 1.3 },
+      "h4": { "fontSize": "24px", "fontWeight": 600, "lineHeight": 1.4 },
+      "body": { "fontSize": "20px", "fontWeight": 400, "lineHeight": 1.6 }
+    },
+    "mobile": {
+      "h1": { "fontSize": "40px", "fontWeight": 800, "lineHeight": 1.2 },
+      "h2": { "fontSize": "32px", "fontWeight": 700, "lineHeight": 1.3 },
+      "h3": { "fontSize": "28px", "fontWeight": 700, "lineHeight": 1.3 },
+      "h4": { "fontSize": "20px", "fontWeight": 600, "lineHeight": 1.4 },
+      "body": { "fontSize": "16px", "fontWeight": 400, "lineHeight": 1.6 }
+    }
+  },
+  "spacing": {
+    "sectionPadding": "100px",
+    "containerMaxWidth": "1200px",
+    "containerPadding": "20px",
+    "gap": "30px"
+  },
+  "borderRadius": {
+    "small": "7px",
+    "medium": "14px",
+    "large": "45px"
+  }
+}
+

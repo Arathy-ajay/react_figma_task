@@ -1,0 +1,126 @@
+.header {
+  padding: 30px 0;
+  background-color: var(--color-white);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--color-dark);
+  text-decoration: none;
+}
+
+.logo-p {
+  font-size: 40px;
+  position: relative;
+}
+
+.logo-star {
+  font-size: 20px;
+  color: var(--color-primary);
+  position: absolute;
+  top: -5px;
+  left: 25px;
+}
+
+.logo-text {
+  margin-left: 30px;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.nav a {
+  color: var(--color-dark);
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: var(--color-primary);
+}
+
+.btn-request {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  padding: 20px 35px;
+  border-radius: 14px;
+  font-size: 20px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-request:hover {
+  background-color: #2a2b3a;
+}
+
+@media (max-width: 1024px) {
+  .nav {
+    gap: 24px;
+  }
+
+  .nav a {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 0;
+  }
+
+  .header-content {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .logo-p {
+    font-size: 30px;
+  }
+
+  .logo-star {
+    font-size: 16px;
+    left: 18px;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+  }
+
+  .nav a {
+    font-size: 16px;
+  }
+
+  .btn-request {
+    padding: 16px 28px;
+    font-size: 16px;
+  }
+}
+
